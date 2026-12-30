@@ -28,7 +28,7 @@ Contributions written with a coding agent are welcome. The person who opens the 
 ## Licences
 
 - New dependencies may only use one of these licences: Apache-2.0, MIT, BSD-2-Clause, BSD-3-Clause, ISC, Zlib, Unicode-3.0, or a combination of these.
-- Exceptions: MPL-2.0 for dependencies that are used unmodified, CDLA-Permissive-2.0 for data, NCSA for the fuzz crate only, and BlueOak-1.0.0 for frontend development tools that are not part of the build.
+- Exceptions: MPL-2.0 for dependencies that are used unmodified, CDLA-Permissive-2.0 for data, NCSA for the fuzz crate only, and BlueOak-1.0.0 for frontend packages that are not part of the build.
 - A new licence is added to that list in its own pull request, with the reason in the description.
 - Where a module uses FFmpeg, it uses a build without the GPL parts (no `--enable-gpl`).
 - A model file that the project ships or downloads needs an entry in the model manifest (`models/models.toml`), and its licence must be Apache-2.0 or MIT.
